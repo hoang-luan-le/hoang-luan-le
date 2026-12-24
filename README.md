@@ -1,23 +1,69 @@
-Hi, I'm Hoang Luan Le 👋
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/hero-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/hero.svg" width="100%" alt="Hoang Luan Le. I turn messy data into data you can trust. A robot arm picks messy data blocks off a belt and stacks them neatly.">
+</picture>
 
-🎓 Second-year Data Science student at the University of Calgary
+Hi, I'm Luan, a second-year data science student at the University of Calgary. I like building data pipelines that clean messy data, check it, and can be used again and again. I also like hardware and robotics, so a robot runs this page.
 
-I'm interested in turning raw data into reusable tools and clear insights. I like building workflows that don't just answer one question, but can be used again and again.
+## Experience
 
-🔭 What I'm into
-- Cleaning and shaping messy data into something usable
-- Exploratory analysis and data visualization
-- Building reusable, well-documented data pipelines
-- Machine learning, and learning more every day
-🛠️ Tools I use
+<a href="https://www.explore-velo.ca/">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/velo-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/velo.svg" width="100%" alt="Data Analyst Intern at Velo. A small scout robot follows a route past the Canadian Rockies.">
+</picture>
+</a>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Velo is a local startup where travellers book private tours led by local guides.
 
-📫 Connect with me
-LinkedIn: https://www.linkedin.com/in/hoangluanle/
-Email: hoangluan.le@ucalgary.ca
+**[Visit Velo](https://www.explore-velo.ca/)**
+
+## Projects
+
+<a href="https://hoang-luan-le.github.io/energy-predictive-maintenance/">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/wind-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/wind.svg" width="100%" alt="Wind Turbine Data Pipeline. An inspection drone scans a turning wind turbine.">
+</picture>
+</a>
+
+Can sensor data warn us before a wind turbine fails? The pipeline works. No model passed the test, and the page shows why.
+
+**[See the live page](https://hoang-luan-le.github.io/energy-predictive-maintenance/)** or [read the code](https://github.com/hoang-luan-le/energy-predictive-maintenance)
+
+<a href="https://github.com/hoang-luan-le/Red-Wine-Quality-Classification">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/wine-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/wine.svg" width="100%" alt="Red Wine Quality. A bar chart of five models. Random forest scores best, with an F1 score of 0.61.">
+</picture>
+</a>
+
+A course project that compares five models on 1,359 wines and looks at which measurements matter most. Alcohol came first.
+
+[Read the code](https://github.com/hoang-luan-le/Red-Wine-Quality-Classification)
+
+## Tools I use
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/tools-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/tools.svg" width="100%" alt="Python, SQL, DuckDB, pandas, NumPy, scikit-learn, Jupyter and Git">
+</picture>
+
+## My year on GitHub
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/output/robot-graph-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/output/robot-graph.svg" width="100%" alt="A robot scans a grid of my GitHub contributions from the last year">
+</picture>
+
+## Off the clock
+
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/soccer-phone.svg">
+  <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/soccer.svg" width="100%" alt="I enjoy playing soccer, and I'm a big Manchester United fan. A robot in a red shirt scores a goal and celebrates.">
+</picture>
+
+## Contact
+
+<a href="https://www.linkedin.com/in/hoangluanle/"><img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/linkedin.svg" height="44" alt="LinkedIn"></a>
+<a href="mailto:hoangluan.le@ucalgary.ca"><img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/email.svg" height="44" alt="Email me"></a>
