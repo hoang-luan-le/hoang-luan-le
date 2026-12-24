@@ -1,0 +1,25 @@
+name: Robot graph
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the graph
+        run: python3 scripts/robot_graph.py "$GITHUB_REPOSITORY_OWNER" "$RUNNER_TEMP/graph"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save it on the output branch, so main keeps a clean history
+        run: |
+          cd "$RUNNER_TEMP/graph"
+          git init -q -b output
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update the robot graph"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" output
