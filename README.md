@@ -38,7 +38,7 @@ Can sensor data warn us before a wind turbine fails? The pipeline works. No mode
 </picture>
 </a>
 
-A course project that compares five models on 1,359 wines and looks at which measurements matter most. Alcohol came first.
+A team course project that compares five models on 1,359 wines. I prepared the shared data, built the random forest and put the final comparison together. Alcohol was the most useful measurement.
 
 [Read the code](https://github.com/hoang-luan-le/Red-Wine-Quality-Classification)
 
