@@ -20,7 +20,7 @@ Velo is a local startup where travellers book private tours led by local guides.
 
 ## Projects
 
-<a href="https://hoang-luan-le.github.io/energy-predictive-maintenance/">
+<a href="https://hoang-luan-le.github.io/wind-turbine-data-pipeline/">
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/wind-phone.svg">
   <img src="https://raw.githubusercontent.com/hoang-luan-le/hoang-luan-le/main/assets/wind.svg" width="100%" alt="Wind Turbine Data Pipeline. An inspection drone scans a turning wind turbine.">
@@ -29,7 +29,7 @@ Velo is a local startup where travellers book private tours led by local guides.
 
 Can sensor data warn us before a wind turbine fails? The pipeline works. No model passed the test, and the page shows why.
 
-**[See the live page](https://hoang-luan-le.github.io/energy-predictive-maintenance/)** or [read the code](https://github.com/hoang-luan-le/energy-predictive-maintenance)
+**[See the live page](https://hoang-luan-le.github.io/wind-turbine-data-pipeline/)** or [read the code](https://github.com/hoang-luan-le/wind-turbine-data-pipeline)
 
 <a href="https://github.com/hoang-luan-le/Red-Wine-Quality-Classification">
 <picture>
